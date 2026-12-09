@@ -6,11 +6,11 @@
       "version": "0.8.0 - 0.9.0"
     },
     "LuaSnip": {
-      "rev": "0abc8f390b278c3b4aabc4c004ac8a088b65cf24",
+      "rev": "8f449f085441b134cc7c14f7b4cb55b881f6871a",
       "src": "https://github.com/L3MON4D3/LuaSnip"
     },
     "aerial.nvim": {
-      "rev": "ac583c330f95bc9731c7cdf71123c0f76d1b0385",
+      "rev": "fcc00b2bea7e831899087b7ba7cca073bcfe29cb",
       "src": "https://github.com/stevearc/aerial.nvim",
       "version": "4.0.0 - 5.0.0"
     },
@@ -44,7 +44,7 @@
       "version": "'master'"
     },
     "copilot.lua": {
-      "rev": "59403aefb11f2522217ac3926c9f262a2cf789d8",
+      "rev": "6b47f917629df67daaf8219248f93df942a5657c",
       "src": "https://github.com/zbirenbaum/copilot.lua",
       "version": "'master'"
     },
@@ -63,7 +63,7 @@
       "src": "https://github.com/HakonHarnes/img-clip.nvim"
     },
     "indent-blankline.nvim": {
-      "rev": "fbc6d88222b5f75613cb95a22e89aa2f4e318a81",
+      "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim",
       "version": "3.8.0 - 4.0.0"
     },
@@ -124,7 +124,7 @@
       "src": "https://github.com/MunifTanjim/nui.nvim"
     },
     "nvim-ansible": {
-      "rev": "c7f595d568b588942d4d0c37b5cd6cae3764a148",
+      "rev": "8bd3df762669ea31bc81d66f1afb1420cbaa939b",
       "src": "https://codeberg.org/mfussenegger/nvim-ansible.git",
       "version": "'main'"
     },
@@ -162,7 +162,7 @@
       "src": "https://github.com/nvim-neotest/nvim-nio"
     },
     "nvim-treesitter": {
-      "rev": "ff9ed1238a7ddc18bdce65b5ef94e62b441fb5f1",
+      "rev": "a7250f678e38943f12cd72c6d962ad564626c0aa",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
@@ -172,7 +172,7 @@
       "version": "'main'"
     },
     "nvim-web-devicons": {
-      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+      "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary.nvim": {
@@ -180,7 +180,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "render-markdown.nvim": {
-      "rev": "a67f826164c38c836fc6060f32b275c4c43317a7",
+      "rev": "d0eec75532054052517b493f70d9e804fb40a35c",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "rustaceanvim": {
@@ -189,7 +189,7 @@
       "version": "9.0.0 - 10.0.0"
     },
     "snacks.nvim": {
-      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+      "rev": "e620d0144be6c3fba16026e94a98d4a56d56f1d1",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "telescope-file-browser.nvim": {
