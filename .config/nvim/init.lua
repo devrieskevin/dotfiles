@@ -1,7 +1,6 @@
 require("config.options")
 
 require("user_commands.lsp")
-require("user_commands.pack")
 
 require("keymaps.multicursor")
 
